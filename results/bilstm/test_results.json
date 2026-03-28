@@ -1,0 +1,7 @@
+{
+  "model": "BiLSTM + Attention",
+  "test_f1": 0.9573,
+  "test_acc": 0.9573,
+  "val_f1": 0.9714745098970973,
+  "best_epoch": 11
+}
